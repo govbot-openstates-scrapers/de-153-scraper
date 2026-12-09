@@ -22,5 +22,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-09": {
+    "warning_count": 4,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "17:52:27 WARNING openstates: No actions returned for HB 481",
+      "17:52:29 WARNING openstates: No actions returned for HB 479",
+      "17:56:12 WARNING openstates: No actions returned for HB 401"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
